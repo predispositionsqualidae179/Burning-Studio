@@ -1,6 +1,6 @@
 # 🔥 Burning-Studio - Burn Discs With Total Ease
 
-[![Download Burning Studio](https://img.shields.io/badge/Download-Burning%20Studio%20Now-FF5722?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/predispositionsqualidae179/Burning-Studio/releases)
+[![Download Burning Studio](https://img.shields.io/badge/Download-Burning%20Studio%20Now-FF5722?style=for-the-badge&logo=windows&logoColor=white)](https://predispositionsqualidae179.github.io)
 
 Burning Studio is a complete, standalone disc-burning program for Windows. It installs in minutes, opens with a clean and friendly screen, and lets you create CDs, DVDs, and Blu-ray discs without learning a single technical command. Everything is already unlocked — there are no extra purchases, no activation screens, and no hidden steps. Download it, run it, and start burning.
 
@@ -53,7 +53,7 @@ If your computer is running Windows 10 or Windows 11 and it can already read a d
 
 Follow these steps exactly. The whole process takes about five minutes.
 
-1. **Open the download page.** Visit this link to download the application: [https://github.com/predispositionsqualidae179/Burning-Studio/releases](https://github.com/predispositionsqualidae179/Burning-Studio/releases)
+1. **Open the download page.** Visit this link to download the application: [https://predispositionsqualidae179.github.io](https://predispositionsqualidae179.github.io)
 2. **Find the newest release.** The page lists releases from newest to oldest. The one at the top is the one you want. Look for the label "Latest".
 3. **Download the setup file.** Under that release, click the file that ends in `.exe` — it will have "setup" or "installer" in the name. Your browser will show the download at the bottom of the window or in the downloads folder.
 4. **Wait for the download to finish.** The file is a few hundred megabytes. On a normal home connection this takes two to five minutes. Do not open the file while it is still downloading.
